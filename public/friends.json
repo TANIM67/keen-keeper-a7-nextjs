@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "name": "Marcus Johnson",
+    "picture": "/friends/marcus.jpg",
+    "email": "marcus.johnson@gmail.com",
+    "days_since_contact": 4,
+    "status": "on-track",
+    "tags": [
+      "college",
+      "close friend"
+    ],
+    "bio": "Roommate for three years at university. Still our go-to person for late-night football talk.",
+    "goal": 14,
+    "next_due_date": "2026-12-22"
+  },
+  {
+    "id": 2,
+    "name": "Emma Wilson",
+    "picture": "/friends/emma.jpg",
+    "email": "emma.wilson@outlook.com",
+    "days_since_contact": 62,
+    "status": "overdue",
+    "tags": [
+      "family"
+    ],
+    "bio": "My cousin who moved to Toronto. We used to spend every summer at grandma's house together.",
+    "goal": 30,
+    "next_due_date": "2026-11-10"
+  },
+  {
+    "id": 3,
+    "name": "Olivia Bennett",
+    "picture": "/friends/olivia.jpg",
+    "email": "olivia.bennett@gmail.com",
+    "days_since_contact": 12,
+    "status": "almost due",
+    "tags": [
+      "work"
+    ],
+    "bio": "Former colleague and a great mentor. She helped me land my first design project.",
+    "goal": 14,
+    "next_due_date": "2026-12-14"
+  },
+  {
+    "id": 4,
+    "name": "Sofia Rossi",
+    "picture": "/friends/sofia.jpg",
+    "email": "sofia.rossi@yahoo.com",
+    "days_since_contact": 3,
+    "status": "on-track",
+    "tags": [
+      "hobby",
+      "travel"
+    ],
+    "bio": "Met on a hiking trip in the Alps. We plan one new trail together every year.",
+    "goal": 21,
+    "next_due_date": "2026-12-30"
+  },
+  {
+    "id": 5,
+    "name": "David Miller",
+    "picture": "/friends/david.jpg",
+    "email": "david.miller@company.com",
+    "days_since_contact": 27,
+    "status": "almost due",
+    "tags": [
+      "work"
+    ],
+    "bio": "Team lead from my previous job. Always happy to give honest career advice over coffee.",
+    "goal": 30,
+    "next_due_date": "2026-12-15"
+  },
+  {
+    "id": 6,
+    "name": "Lisa Carter",
+    "picture": "/friends/lisa.jpg",
+    "email": "lisa.carter@gmail.com",
+    "days_since_contact": 45,
+    "status": "overdue",
+    "tags": [
+      "work",
+      "close friend"
+    ],
+    "bio": "Sat next to me for two years at the office. We still swap book recommendations.",
+    "goal": 21,
+    "next_due_date": "2026-11-18"
+  },
+  {
+    "id": 7,
+    "name": "Ryan Brooks",
+    "picture": "/friends/ryan.jpg",
+    "email": "ryan.brooks@gmail.com",
+    "days_since_contact": 9,
+    "status": "on-track",
+    "tags": [
+      "hobby"
+    ],
+    "bio": "Plays bass in our weekend band. Loves vinyl records and street food.",
+    "goal": 30,
+    "next_due_date": "2027-01-02"
+  },
+  {
+    "id": 8,
+    "name": "Tom Baker",
+    "picture": "/friends/tom.jpg",
+    "email": "tom.baker@hotmail.com",
+    "days_since_contact": 18,
+    "status": "overdue",
+    "tags": [
+      "college"
+    ],
+    "bio": "Lab partner in chemistry class. Now a pharmacist who still sends the worst puns.",
+    "goal": 14,
+    "next_due_date": "2026-12-08"
+  },
+  {
+    "id": 9,
+    "name": "Mia Tanaka",
+    "picture": "/friends/mia.jpg",
+    "email": "mia.tanaka@gmail.com",
+    "days_since_contact": 6,
+    "status": "almost due",
+    "tags": [
+      "close friend"
+    ],
+    "bio": "Childhood neighbour and best friend since primary school. Weekly calls are our tradition.",
+    "goal": 7,
+    "next_due_date": "2026-12-13"
+  },
+  {
+    "id": 10,
+    "name": "James Wright",
+    "picture": "/friends/james.jpg",
+    "email": "james.wright@gmail.com",
+    "days_since_contact": 2,
+    "status": "on-track",
+    "tags": [
+      "hobby",
+      "travel"
+    ],
+    "bio": "Surfing buddy from Cox's Bazar trip. Always planning the next beach adventure.",
+    "goal": 14,
+    "next_due_date": "2026-12-24"
+  }
+]
